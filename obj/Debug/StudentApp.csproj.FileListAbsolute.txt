@@ -1,0 +1,26 @@
+C:\Users\kebab\source\repos\StudentApp_TabControl\bin\Debug\Revision.exe.config
+C:\Users\kebab\source\repos\StudentApp_TabControl\bin\Debug\Revision.exe
+C:\Users\kebab\source\repos\StudentApp_TabControl\bin\Debug\Revision.pdb
+C:\Users\kebab\source\repos\StudentApp_TabControl\obj\Debug\StudentApp.csproj.AssemblyReference.cache
+C:\Users\kebab\source\repos\StudentApp_TabControl\obj\Debug\Revision.exe.config
+C:\Users\kebab\source\repos\StudentApp_TabControl\obj\Debug\StudentApp.Properties.Resources.resources
+C:\Users\kebab\source\repos\StudentApp_TabControl\obj\Debug\StudentApp.csproj.GenerateResource.cache
+C:\Users\kebab\source\repos\StudentApp_TabControl\obj\Debug\StudentApp.csproj.CoreCompileInputs.cache
+C:\Users\kebab\source\repos\StudentApp_TabControl\obj\Debug\Revision.exe
+C:\Users\kebab\source\repos\StudentApp_TabControl\obj\Debug\Revision.pdb
+C:\Users\kebab\source\repos\StudentApp_TabControl\obj\Debug\StudentApp.AddEditStudentForm.resources
+C:\Users\kebab\source\repos\StudentApp_TabControl\obj\Debug\StudentApp.DisplayStudentInfoForm.resources
+C:\Users\kebab\source\repos\StudentApp_TabControl\obj\Debug\StudentApp.TabControlForm.resources
+C:\Users\kebab\source\repos\StudentApp_TabControl - Copy\bin\Debug\Revision.exe.config
+C:\Users\kebab\source\repos\StudentApp_TabControl - Copy\bin\Debug\Revision.exe
+C:\Users\kebab\source\repos\StudentApp_TabControl - Copy\bin\Debug\Revision.pdb
+C:\Users\kebab\source\repos\StudentApp_TabControl - Copy\obj\Debug\StudentApp.csproj.AssemblyReference.cache
+C:\Users\kebab\source\repos\StudentApp_TabControl - Copy\obj\Debug\Revision.exe.config
+C:\Users\kebab\source\repos\StudentApp_TabControl - Copy\obj\Debug\StudentApp.AddEditStudentForm.resources
+C:\Users\kebab\source\repos\StudentApp_TabControl - Copy\obj\Debug\StudentApp.DisplayStudentInfoForm.resources
+C:\Users\kebab\source\repos\StudentApp_TabControl - Copy\obj\Debug\StudentApp.Properties.Resources.resources
+C:\Users\kebab\source\repos\StudentApp_TabControl - Copy\obj\Debug\StudentApp.TabControlForm.resources
+C:\Users\kebab\source\repos\StudentApp_TabControl - Copy\obj\Debug\StudentApp.csproj.GenerateResource.cache
+C:\Users\kebab\source\repos\StudentApp_TabControl - Copy\obj\Debug\StudentApp.csproj.CoreCompileInputs.cache
+C:\Users\kebab\source\repos\StudentApp_TabControl - Copy\obj\Debug\Revision.exe
+C:\Users\kebab\source\repos\StudentApp_TabControl - Copy\obj\Debug\Revision.pdb

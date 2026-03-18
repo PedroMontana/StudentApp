@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kebab\\source\\repos\\StudentApp_TabControl\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C0271D40-526A-46CD-8759-197C75216B05}|StudentApp.csproj|c:\\users\\kebab\\source\\repos\\studentapp_tabcontrol\\clsstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0271D40-526A-46CD-8759-197C75216B05}|StudentApp.csproj|solutionrelative:clsstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "clsStudent.cs",
+              "DocumentMoniker": "C:\\Users\\kebab\\source\\repos\\StudentApp_TabControl\\clsStudent.cs",
+              "RelativeDocumentMoniker": "clsStudent.cs",
+              "ToolTip": "C:\\Users\\kebab\\source\\repos\\StudentApp_TabControl\\clsStudent.cs",
+              "RelativeToolTip": "clsStudent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T23:15:19.597Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

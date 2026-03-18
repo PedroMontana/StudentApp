@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kebab\\source\\repos\\StudentApp_TabControl - Copy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C0271D40-526A-46CD-8759-197C75216B05}|StudentApp.csproj|C:\\Users\\kebab\\source\\repos\\StudentApp_TabControl - Copy\\tabcontrolfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0271D40-526A-46CD-8759-197C75216B05}|StudentApp.csproj|solutionrelative:tabcontrolfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0271D40-526A-46CD-8759-197C75216B05}|StudentApp.csproj|C:\\Users\\kebab\\source\\repos\\StudentApp_TabControl - Copy\\addeditstudentfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0271D40-526A-46CD-8759-197C75216B05}|StudentApp.csproj|solutionrelative:addeditstudentfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0271D40-526A-46CD-8759-197C75216B05}|StudentApp.csproj|c:\\users\\kebab\\source\\repos\\studentapp_tabcontrol - copy\\addeditstudentfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C0271D40-526A-46CD-8759-197C75216B05}|StudentApp.csproj|solutionrelative:addeditstudentfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0271D40-526A-46CD-8759-197C75216B05}|StudentApp.csproj|C:\\Users\\kebab\\source\\repos\\StudentApp_TabControl - Copy\\tabcontrolfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C0271D40-526A-46CD-8759-197C75216B05}|StudentApp.csproj|solutionrelative:tabcontrolfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddEditStudentFrm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kebab\\source\\repos\\StudentApp_TabControl - Copy\\AddEditStudentFrm.cs",
+              "RelativeDocumentMoniker": "AddEditStudentFrm.cs",
+              "ToolTip": "C:\\Users\\kebab\\source\\repos\\StudentApp_TabControl - Copy\\AddEditStudentFrm.cs [Design]",
+              "RelativeToolTip": "AddEditStudentFrm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T01:58:44.682Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddEditStudentFrm.cs",
+              "DocumentMoniker": "C:\\Users\\kebab\\source\\repos\\StudentApp_TabControl - Copy\\AddEditStudentFrm.cs",
+              "RelativeDocumentMoniker": "AddEditStudentFrm.cs",
+              "ToolTip": "C:\\Users\\kebab\\source\\repos\\StudentApp_TabControl - Copy\\AddEditStudentFrm.cs",
+              "RelativeToolTip": "AddEditStudentFrm.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAuwJEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T22:40:29.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TabControlFrm.cs",
+              "DocumentMoniker": "C:\\Users\\kebab\\source\\repos\\StudentApp_TabControl - Copy\\TabControlFrm.cs",
+              "RelativeDocumentMoniker": "TabControlFrm.cs",
+              "ToolTip": "C:\\Users\\kebab\\source\\repos\\StudentApp_TabControl - Copy\\TabControlFrm.cs",
+              "RelativeToolTip": "TabControlFrm.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAuwHgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T22:37:01.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TabControlFrm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kebab\\source\\repos\\StudentApp_TabControl - Copy\\TabControlFrm.cs",
+              "RelativeDocumentMoniker": "TabControlFrm.cs",
+              "ToolTip": "C:\\Users\\kebab\\source\\repos\\StudentApp_TabControl - Copy\\TabControlFrm.cs [Design]",
+              "RelativeToolTip": "TabControlFrm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T22:36:53.421Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
